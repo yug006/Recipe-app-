@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fdf2e0;
+}
+
+
+nav {
+  width: 90%;
+  height: 10rem;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 10px;
+
+  background: url("files/img.jpg") center/cover no-repeat;
+}
+
+nav h1 {
+  font-size: 3rem;
+  color: #ffae23;
+}
+
+main {
+  width: 100%;
+  text-align: center;
+}
+
+
+#search {
+  border: 1px solid black;
+  width: 20rem;
+  margin: 15px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffd89d;
+  border-radius: 10px;
+}
+
+#inputbox {
+  width: 90%;
+  border: none;
+  background: transparent;
+  padding-left: 5px;
+}
+#inputbox:focus {
+  outline: none;
+  background-color: transparent;
+}
+
+#search-btn {
+  height: 28px;
+  width: 30px;
+  border: none;
+  background: transparent;
+}
+
+
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr)) ;
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+
+.recipe-card {
+  width: 100%;
+  height: 24rem;
+  background-color: #ff8e3c;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: start;
+
+}
+
+.recipe-card h3{
+
+font-size: 15px;
+margin-bottom: auto;
+
+padding: 5px;
+
+
+}
+.recipe-card img {
+  width: 100%;
+  height: 15rem;
+  object-fit: cover;
+}
+
+
+
+.recipe-btn {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 6px;
+  margin-top: 10px;
+  background-color: #ffae23;
+  color: white;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 700px;
+  text-align: center;
+  position: relative;
+  
+}
+
+
+
+
+#close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
